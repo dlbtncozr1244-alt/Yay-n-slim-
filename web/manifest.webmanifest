@@ -1,0 +1,10 @@
+{
+  "name": "Slime Ustası LIVE",
+  "short_name": "Slime Ustası",
+  "description": "3D TikTok LIVE etkileşimli Türkçe slime yapma oyunu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#110b24",
+  "theme_color": "#110b24"
+}

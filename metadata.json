@@ -1,0 +1,6 @@
+{
+  "name": "Slime Ustası",
+  "description": "3D TikTok LIVE etkileşimli Türkçe slime yapma oyunu - mobil web ve Android uyumlu",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
